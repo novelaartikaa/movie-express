@@ -1,0 +1,51 @@
+{
+	"info": {
+		"_postman_id": "0271c910-b14e-4e0b-bda2-080606260818",
+		"name": "movie-express",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49014628",
+		"_collection_link": "https://novelaartikasaridevi-2139684.postman.co/workspace/Novela-artika-Sari-devi's-Works~5e19834c-ec04-46c8-88ef-110aee32485c/collection/49014628-0271c910-b14e-4e0b-bda2-080606260818?action=share&source=collection_link&creator=49014628"
+	},
+	"item": [
+		{
+			"name": "create",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "list movie",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "list movie berdasarkan id",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "update berdasarkan id",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "delete",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
